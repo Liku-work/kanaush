@@ -1,0 +1,51 @@
+2026/04/08 13:07:31.008835 
+2026/04/08 13:07:31.008835 LS Engine v6.0 (Go Port) - Optimized
+2026/04/08 13:07:31.008835 App: lsengine v1.0.0 (development)
+2026/04/08 13:07:31.009388 
+2026/04/08 13:07:31.009388   Endpoints:
+2026/04/08 13:07:31.009388     • http://localhost:1505 - UI
+2026/04/08 13:07:31.015329     • http://localhost:1505/ws - WebSocket
+2026/04/08 13:07:31.015760     • http://localhost:1505/metrics - Metrics (JSON/Prometheus)
+2026/04/08 13:07:31.015760     • http://localhost:1505/health - Health Check
+2026/04/08 13:07:31.016270     • http://localhost:1505/upload - File Upload
+2026/04/08 13:07:31.029930     • http://localhost:1505/stream - Server-Sent Events
+2026/04/08 13:07:31.031666 
+2026/04/08 13:07:31.031666   Features:
+2026/04/08 13:07:31.031666     • To-Call:        <script to-call="archivo.js"></script>
+2026/04/08 13:07:31.031666     • Native Import:  <script>import {all} from "archivo.js"</script>
+2026/04/08 13:07:31.032279     • LS Script:      <script src="archivo.js" ls></script>
+2026/04/08 13:07:31.032279     • LS-WS Script:   <script src="archivo.js" ls-ws></script>
+2026/04/08 13:07:31.032279 
+2026/04/08 13:07:31.032787     • File: server.js
+2026/04/08 13:07:31.033272 
+2026/04/08 13:07:31.033272 Server running at http://localhost:1505
+2026/04/08 13:07:31.033272 Server starting on :1505
+2026/04/08 13:41:24.593223 Shutting down...
+2026/04/08 13:41:29.884892 
+2026/04/08 13:41:29.891964 LS Engine v6.0 (Go Port) - Optimized
+2026/04/08 13:41:29.896980 App: lsengine v1.0.0 (development)
+2026/04/08 13:41:29.913433 
+2026/04/08 13:41:29.913433   Endpoints:
+2026/04/08 13:41:29.913433     • http://localhost:1505 - UI
+2026/04/08 13:41:29.925795     • http://localhost:1505/ws - WebSocket
+2026/04/08 13:41:29.926244     • http://localhost:1505/metrics - Metrics (JSON/Prometheus)
+2026/04/08 13:41:29.948778     • http://localhost:1505/health - Health Check
+2026/04/08 13:41:29.964892     • http://localhost:1505/upload - File Upload
+2026/04/08 13:41:29.971606     • http://localhost:1505/stream - Server-Sent Events
+2026/04/08 13:41:29.971825 
+2026/04/08 13:41:29.971825   Features:
+2026/04/08 13:41:29.971825     • To-Call:        <script to-call="archivo.js"></script>
+2026/04/08 13:41:29.971825     • Native Import:  <script>import {all} from "archivo.js"</script>
+2026/04/08 13:41:29.972584     • LS Script:      <script src="archivo.js" ls></script>
+2026/04/08 13:41:29.972584     • LS-WS Script:   <script src="archivo.js" ls-ws></script>
+2026/04/08 13:41:29.972584 
+2026/04/08 13:41:29.972584     • File: server.js
+2026/04/08 13:41:29.973161 
+2026/04/08 13:41:29.973161 Server running at http://localhost:1505
+2026/04/08 13:41:29.973161 🚀 Servidor iniciado en http://localhost:1505
+2026/04/08 13:41:29.973161 📊 Métricas en http://localhost:1505/metrics
+2026/04/08 13:41:29.973731 ❤️  Health check en http://localhost:1505/health
+2026/04/08 13:41:39.623133 [GET] / - 200 - 0s
+2026/04/08 13:41:41.729639 [GET] /favicon.ico - 404 - 0s
+2026/04/08 13:41:45.686998 [GET] / - 200 - 0s
+2026/04/08 13:55:12.766668 🛑 Apagando servidor...
